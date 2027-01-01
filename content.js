@@ -191,6 +191,6 @@ window.PORTFOLIO_DATA = {
     whatsapp: "8801836774598",
     github: "https://github.com/",
     linkedin: "",
-    facebook: "https://www.facebook.com/hasan202212"
+    facebook: "https://www.facebook.com/hasan202212",
   }
 };
